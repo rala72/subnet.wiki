@@ -1,1 +1,0 @@
-&copy;[rala.io](http://www.rala.io)
