@@ -1,8 +1,4 @@
 <!--# Subnet.jar-->
-## **This library will probably soon be public**
-Until then you can check it out and download on my [homepage](https://www.rala.io/#/library/subnet).
-
-
 ## Here is a snippet of my homepage about this library
 ### Used in
 This library is used in following programms:
